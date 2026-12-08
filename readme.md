@@ -1,0 +1,1 @@
+ok so this is a test for c and vulkan setup is in `vulkan_setup.h` and rendering is in `vulkan_render.h` and update init and destroy is in `gamelayer.c`, run `build.sh` to compile it you will find executable in `build/app`, right now its only a **3d triangle** hope you like it :).
