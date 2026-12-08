@@ -1,0 +1,62 @@
+[
+  {
+    "directory": "/home/rafi/Projects/codeing_projects/c/c-vulkan",
+    "file": "/home/rafi/Projects/codeing_projects/c/c-vulkan/main.c",
+    "arguments": [
+      "gcc",
+      "-std=c99",
+      "-Wpedantic",
+      "-O0",
+      "-g3",
+      "-fno-omit-frame-pointer",
+      "-fsanitize=address,undefined",
+      "-DVK_NO_PROTOTYPES",
+      "-Wall",
+      "-Ivendor/cglm/include",
+      "-Ivendor/cglm/include/cglm",
+      "-Ivendor/volk",
+      "-Ivendor/vulkan-headers/include",
+      "-Ivendor/glfw/include",
+      "-Ivendor/vma/include",
+      "-Ivendor/vulkan-headers/include",
+      "-I.",
+      "-I./utils",
+      "-I./shaders",
+      "-I./.cache",
+      "-I./.cache/clangd",
+      "-I./.cache/clangd/index",
+      "-c",
+      "./main.c"
+    ]
+  },
+  {
+    "directory": "/home/rafi/Projects/codeing_projects/c/c-vulkan",
+    "file": "/home/rafi/Projects/codeing_projects/c/c-vulkan/gamelayer.c",
+    "arguments": [
+      "gcc",
+      "-std=c99",
+      "-Wpedantic",
+      "-O0",
+      "-g3",
+      "-fno-omit-frame-pointer",
+      "-fsanitize=address,undefined",
+      "-DVK_NO_PROTOTYPES",
+      "-Wall",
+      "-Ivendor/cglm/include",
+      "-Ivendor/cglm/include/cglm",
+      "-Ivendor/volk",
+      "-Ivendor/vulkan-headers/include",
+      "-Ivendor/glfw/include",
+      "-Ivendor/vma/include",
+      "-Ivendor/vulkan-headers/include",
+      "-I.",
+      "-I./utils",
+      "-I./shaders",
+      "-I./.cache",
+      "-I./.cache/clangd",
+      "-I./.cache/clangd/index",
+      "-c",
+      "./gamelayer.c"
+    ]
+  }
+]

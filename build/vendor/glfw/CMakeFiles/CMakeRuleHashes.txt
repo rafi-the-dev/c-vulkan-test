@@ -1,0 +1,20 @@
+# Hashes of file build rules.
+22db3a305465aebd5d690a3a881ea9cf src/CMakeFiles/update_mappings
+7ecf370f30dc0b9ace89c0be5fdc97ea src/fractional-scale-v1-client-protocol-code.h
+88d2879be150978279715ae26cfeb8a5 src/fractional-scale-v1-client-protocol.h
+bda029dcc991b97f8baf38a672e40420 src/idle-inhibit-unstable-v1-client-protocol-code.h
+5eda162af50b4e26c9f70a31bda5eaec src/idle-inhibit-unstable-v1-client-protocol.h
+f00ba2229073b508ae3155f31e2a9bb9 src/pointer-constraints-unstable-v1-client-protocol-code.h
+9a4f0bed49837ef97274303c392d682e src/pointer-constraints-unstable-v1-client-protocol.h
+dbb52c74ba727603b56b3d41bf063a86 src/relative-pointer-unstable-v1-client-protocol-code.h
+b89cf3c7184a43441d68547583b6122f src/relative-pointer-unstable-v1-client-protocol.h
+7a550caf1c64cc5913c8f90c498a5804 src/viewporter-client-protocol-code.h
+9b32315633b1d7c94e8766db477f5e2f src/viewporter-client-protocol.h
+c98161695cb3644b0d3e3715066df40d src/wayland-client-protocol-code.h
+51ecd62a37f1778c65c6b03692f29f13 src/wayland-client-protocol.h
+57f095dd2f077c5f50d0a6f3b3f46bd1 src/xdg-activation-v1-client-protocol-code.h
+4eb98ab10ae2de93bcd4981d67503264 src/xdg-activation-v1-client-protocol.h
+18f5d2c430be2737970d7b2b150c3674 src/xdg-decoration-unstable-v1-client-protocol-code.h
+875bbc2d0f56f089fe4b2063cc08bc68 src/xdg-decoration-unstable-v1-client-protocol.h
+17a9506f68ea24180c2d420ba36e7bf2 src/xdg-shell-client-protocol-code.h
+be1447e5dbafde6842d083e637bf2815 src/xdg-shell-client-protocol.h
